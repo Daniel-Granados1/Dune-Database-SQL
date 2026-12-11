@@ -17,8 +17,11 @@ Instructions for installation and execution Requirements:
 Installation:
 
 1.- MySQL Server 8.0 or later.
+
 2.- DBeaver Community or another compatible SQL client
+
 3.- Verify that all four SQL files are located in the same directory 
+
 - the file dune-structure-two is designated to create the structure of the database
 - the file dune-data-two is designated to insert the data of the tables
 - the files demonstration and dune-queries are designated to perform the four analyses and to demonstrate the use of the database.
