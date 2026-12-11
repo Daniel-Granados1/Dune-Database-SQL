@@ -55,7 +55,7 @@ The database consists of nine relational tables:
 
 Analytical Queries
 
-The project includes 13 analytical queries organized into four categories. These queries are in the file dune-queries.
+The project includes 12 analytical queries organized into four categories. These queries are in the file dune-queries.
 
 Political Analysis:
 
