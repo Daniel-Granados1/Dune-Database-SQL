@@ -21,6 +21,7 @@ Example usage
 Database Structure
 
 Entity Relationship Diagram
+
 <img width="790" height="712" alt="imagen" src="https://github.com/user-attachments/assets/ab78c6bb-df48-41ca-9006-202d2cb49d5c" />
 
 The following diagram illustrates the database structure and the relationships between its entities.
