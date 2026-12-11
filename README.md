@@ -38,6 +38,7 @@ Execution
 
 5.- Execute the queries of your preference from the files demonstration and dune-queries
 
+Important: Execute the database creation and data insertion scripts in the correct order. The insertion script is intended to be executed once on a newly created database.
 
 Database Structure
 
