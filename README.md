@@ -63,15 +63,15 @@ Political Analysis:
 
 Military Analysis:
 
--Queries from 4-6, Conflict types and participants.
+- Queries from 4-6, Conflict types and participants.
 
 Territorial Analysis:
 
--Queries from 7-9, Planets, resources, and conflicts.
+- Queries from 7-9, Planets, resources, and conflicts.
 
 Economic Analysis: 
 
--Queries from 10-12, Resource consumption and conflict costs.
+- Queries from 10-12, Resource consumption and conflict costs.
 
 Entity Relationship Diagram
 
